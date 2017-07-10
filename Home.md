@@ -6,6 +6,9 @@ Here you will find informations on the differents parts of this datalogger.
 
 
 ## Hardware informations
+
+go [[here|HDreview]] if you want to have a review of the hardware.
+
 Here is informations about the hardware
 Hardware is split in to parts :
 * The digital board
