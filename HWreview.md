@@ -1,3 +1,3 @@
 # Hardware review
 
-Blablabla test page
+[[https://github.com/netbomo/datalogger-project/blob/master/Hardware/diagram.png|alt=diagram]]
