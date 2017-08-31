@@ -1,6 +1,6 @@
 # ROADMAP V1
 
-Here are collected allneeds before have a ready to deploy WINDLOGGER V1
+Here are collected all needs before have a ready to deploy WINDLOGGER V1
 
 ### General
 * move to V1 master branch
@@ -38,7 +38,7 @@ Here are collected allneeds before have a ready to deploy WINDLOGGER V1
 * Add SD card output possibility
 * Add WIFI output possibility
 * Add GPRS output possibility
-* 2 output string style : csv and json
+* 2 output string style : csv and json -> gilou
 * Clean code
 * Add documentation
 
@@ -58,4 +58,4 @@ Here are collected allneeds before have a ready to deploy WINDLOGGER V1
 * Add my_windturbine display
 
 ### Script
-* Improve script to mede it easier to use
+* Improve script to made it easier to use
