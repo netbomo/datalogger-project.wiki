@@ -11,8 +11,7 @@ If your module come without EmonESP, install it before to solder it.
 
 ### Connexion
 
-| Huzzah board | Usart to USB |
-|              | with cp2102  |
+| Huzzah board | Usart to USB with cp2102 |
 | ------------ | ------------ |
 | V+           | +5V          |
 | GND          | GND          |
