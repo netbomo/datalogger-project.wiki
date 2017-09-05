@@ -25,5 +25,8 @@ the shield board is design to be plug in the digital board blablabla...
 
 The firmware is a small program write to be download in the microcontroller.
 
+### Output capabilities
+All informations are [[here|Output]].
+
 
 ## Software informations
