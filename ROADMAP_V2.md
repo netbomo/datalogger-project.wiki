@@ -4,6 +4,7 @@ Here are collected all needs before have a ready to deploy WINDLOGGER V2
 
 ### General
 * Create a V2 dev branch
+* move to the https://github.com/MCUdude/MightyCore
 
 
 ### Hardware
